@@ -1,0 +1,78 @@
+body{
+    background-color:#235889;
+    margin:0; 
+    padding:0; 
+    overflow: hidden; 
+    display: grid; /*was orignally flex*/
+    justify-content: center; 
+    align-items: center;
+    position:relative; 
+    height: 100vh;  
+}
+
+.raindrop{
+    position: absolute; 
+    width: 2px;
+    height: 15px; 
+    background-color: #ffffff;
+    animation: fall linear infinite; 
+    top: -15px; 
+}
+/* for the rain */
+@keyframes fall{
+    from{
+        transform: translateY(25vh); 
+    }
+    to{
+        transform: translateY(100vh);
+    }
+}
+/* working on lighting */
+
+.cloud1{  /*different sections bc i want the clouds to be different colors*/
+    margin: 0%; 
+    filter: blur(1px); 
+    animation: flash 2s infinite; 
+    animation-delay: 1s; 
+}
+
+@keyframes flash{
+    0%, 10%, 100%{
+        fill: #40424a; 
+    }
+     2.5%, 4%{
+        fill: white; 
+    }
+}
+
+.cloud2{  /*was lightning*/ 
+    margin: 0%; 
+    filter: blur(1px); 
+    animation: flash1 2s infinite; 
+    animation-delay: 1s; 
+}
+
+@keyframes flash1{
+    0%, 10%, 100%{
+        fill: #3d3e40; 
+    }
+     2.5%, 4%{
+        fill: white; 
+    }
+}
+
+.cloud3{  /*was lightning*/ 
+    margin: 0%; 
+    filter: blur(1px); 
+    animation: flash2 2s infinite; 
+    animation-delay: 1s; 
+}
+
+@keyframes flash2{
+    0%, 10%, 100%{
+        fill: #35373b; 
+    }
+     2.5%, 4%{
+        fill: white; 
+    }
+}
